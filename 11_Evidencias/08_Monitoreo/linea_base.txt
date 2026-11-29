@@ -1,0 +1,52 @@
+session_id|login_name|status|host_name|program_name|request_status|command|cpu_time|total_elapsed_time|logical_reads|reads|writes|wait_type|wait_time|blocking_session_id|base_de_datos|sql_texto
+----------|----------|------|---------|------------|--------------|-------|--------|------------------|-------------|-----|------|---------|---------|-------------------|-------------|---------
+57|Fofo\adolf|running|FOFO|SQLCMD|running|SELECT|36|43|3444|29|0|NULL|0|0|master|/* Baseline de sesiones, esperas, lecturas, CPU, bloqueos y actividad de instancia. */
+SELECT s.session_id,s.login_name,s.status,s.host_name,s.program_name,
+ r.status AS request_status,r.command,r.cpu_time,r.total_elapsed_time,r.logical_reads,
+ r.reads,r.w
+
+(1 filas afectadas)
+wait_type|waiting_tasks_count|wait_time_ms
+---------|-------------------|------------
+SOS_WORK_DISPATCHER|143599939|41587882361
+BROKER_TASK_STOP|33978|1914696912
+LOGMGR_QUEUE|1485507|1843720651
+SLEEP_TASK|423183|1693472816
+DISPATCHER_QUEUE_SEMAPHORE|1789|1400160217
+CLR_AUTO_EVENT|2922|921837632
+XE_DISPATCHER_WAIT|1074|523018418
+PREEMPTIVE_XE_DISPATCHER|60|513642562
+DIRTY_PAGE_POLL|475862|460930832
+XE_TIMER_EVENT|64973|460930481
+SQLTRACE_INCREMENTAL_FLUSH_SLEEP|12907|460928654
+HADR_FILESTREAM_IOMGR_IOCOMPLETION|101514|460927965
+REQUEST_FOR_DEADLOCK_SEARCH|10329|460918841
+CHECKPOINT_QUEUE|72|460872366
+QDS_PERSIST_TASK_MAIN_LOOP_SLEEP|871|460860970
+LAZYWRITER_SLEEP|47357853|460809298
+SP_SERVER_DIAGNOSTICS_SLEEP|3551|460800168
+ONDEMAND_TASK_QUEUE|10215973|460674736
+QDS_ASYNC_QUEUE|46|460620081
+BROKER_EVENTHANDLER|20|460546868
+
+(20 filas afectadas)
+BaseDatos|Objeto|Seeks|Scans|Lookups
+---------|------|-----|-----|-------
+NautaSalud|Cita|10|16|0
+NautaSalud|AuditoriaCita|0|6|0
+NautaSalud|Paciente|18|4|0
+NautaSalud|Profesional|14|2|0
+NautaSalud|Consultorio|12|2|0
+NautaSalud|Especialidad|4|2|0
+NautaSalud|Consulta|10|2|1
+NautaSalud|Diagnostico|1|2|1
+NautaSalud|Prescripcion|0|2|0
+NautaSalud|Factura|0|2|0
+
+(10 filas afectadas)
+Archivo|num_of_reads|num_of_writes|io_stall_read_ms|io_stall_write_ms|num_of_bytes_read|num_of_bytes_written
+-------|------------|-------------|----------------|-----------------|-----------------|--------------------
+NautaSalud|2498|552|1339|437|29679616|4636672
+NautaSalud_log|11|387|7|118|1029632|2879488
+
+(2 filas afectadas)
