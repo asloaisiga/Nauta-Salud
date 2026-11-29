@@ -1,0 +1,5 @@
+﻿Resultado
+---------
+CHECKDB V1 sin errores
+
+(1 filas afectadas)

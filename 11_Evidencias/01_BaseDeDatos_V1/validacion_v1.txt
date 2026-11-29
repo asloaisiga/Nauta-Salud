@@ -1,0 +1,69 @@
+﻿Changed database context to 'NautaSalud_V1_Validacion'.
+Tablas
+------
+10
+
+(1 filas afectadas)
+TotalRegistros
+--------------
+2904
+
+(1 filas afectadas)
+NombreCompleto|Fecha|Hora|Medico|Estado
+--------------|-----|----|------|------
+Paciente de prueba 1|2026-09-01|08:00:00|Profesional 1|REALIZADA
+Paciente de prueba 2|2026-09-01|08:00:00|Profesional 2|REALIZADA
+Paciente de prueba 3|2026-09-01|08:00:00|Profesional 3|REALIZADA
+Paciente de prueba 4|2026-09-01|08:00:00|Profesional 4|REALIZADA
+Paciente de prueba 5|2026-09-01|08:00:00|Profesional 5|REALIZADA
+Paciente de prueba 6|2026-09-01|08:00:00|Profesional 6|REALIZADA
+Paciente de prueba 7|2026-09-01|09:00:00|Profesional 7|REALIZADA
+Paciente de prueba 8|2026-09-01|09:00:00|Profesional 8|REALIZADA
+Paciente de prueba 9|2026-09-01|09:00:00|Profesional 9|REALIZADA
+Paciente de prueba 10|2026-09-01|09:00:00|Profesional 10|REALIZADA
+
+(10 filas afectadas)
+FKs
+---
+9
+
+(1 filas afectadas)
+Indice|Tabla
+------|-----
+UX_Cita_Profesional_Turno|Cita
+UX_Cita_Consultorio_Turno|Cita
+IX_Cita_Paciente_Fecha|Cita
+IX_Cita_Profesional_Fecha|Cita
+IX_Diagnostico_Consulta|Diagnostico
+
+(5 filas afectadas)
+ClavesPrimarias
+---------------
+10
+
+(1 filas afectadas)
+RestriccionesCheck
+------------------
+8
+
+(1 filas afectadas)
+RestriccionesNoConfiables
+-------------------------
+0
+
+(1 filas afectadas)
+IndicesAdicionales
+------------------
+11
+
+(1 filas afectadas)
+ChoquesProfesional
+------------------
+0
+
+(1 filas afectadas)
+ChoquesConsultorio
+------------------
+0
+
+(1 filas afectadas)
