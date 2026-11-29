@@ -1,0 +1,17 @@
+Changed database context to 'master'.
+Evento|MarcaTiempoUTC|DuracionMicrosegundos|NumeroError|BaseDatos|TextoSQL
+------|--------------|---------------------|-----------|---------|--------
+sql_statement_completed|2026-11-29 07:55:01.992|14094|NULL|NautaSalud|SELECT TOP(50) * FROM dbo.Cita WHERE PacienteID=1 ORDER BY Fecha DESC;
+EXEC dbo.usp_HistorialPaciente @PacienteID=1;
+BEGIN TRY
+ EXEC dbo.usp_HistorialPaciente @PacienteID=-999;
+END TRY BEGIN CATCH SELECT ERROR_MESSAGE() AS ErrorControlado; END CATCH;
+
+error_reported|2026-11-29 07:55:01.992|NULL|51001|NautaSalud|SELECT TOP(50) * FROM dbo.Cita WHERE PacienteID=1 ORDER BY Fecha DESC;
+EXEC dbo.usp_HistorialPaciente @PacienteID=1;
+BEGIN TRY
+ EXEC dbo.usp_HistorialPaciente @PacienteID=-999;
+END TRY BEGIN CATCH SELECT ERROR_MESSAGE() AS ErrorControlado; END CATCH;
+
+
+(2 filas afectadas)

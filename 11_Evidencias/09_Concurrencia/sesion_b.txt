@@ -1,0 +1,18 @@
+Changed database context to 'NautaSalud'.
+SesionB
+-------
+58
+
+(1 filas afectadas)
+
+(1 filas afectadas)
+Resultado
+---------
+Actualización tras liberación
+
+(1 filas afectadas)
+TransaccionesFinales
+--------------------
+0
+
+(1 filas afectadas)

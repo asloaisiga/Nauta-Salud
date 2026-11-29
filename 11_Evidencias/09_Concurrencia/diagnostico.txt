@@ -1,0 +1,19 @@
+Bloqueada|Bloqueadora|wait_type|wait_time|wait_resource|status|command|Instruccion
+---------|-----------|---------|---------|-------------|------|-------|-----------
+58|57|LCK_M_X|1735|KEY: 24:72057594047365120 (8194443284a0)|suspended|UPDATE|(@1 nvarchar(4000),@2 tinyint)UPDATE [dbo].[Paciente] set [Telefono] = @1  WHERE [PacienteID]=@2
+
+(1 filas afectadas)
+request_session_id|resource_type|request_mode|request_status|resource_description
+------------------|-------------|------------|--------------|--------------------
+57|DATABASE|S|GRANT|                                                                                                                                                                                                                                                                
+57|PAGE|IX|GRANT|1:608                                                                                                                                                                                                                                                           
+57|KEY|X|GRANT|(8194443284a0)                                                                                                                                                                                                                                                  
+57|OBJECT|IX|GRANT|                                                                                                                                                                                                                                                                
+58|PAGE|IX|GRANT|1:608                                                                                                                                                                                                                                                           
+58|KEY|X|WAIT|(8194443284a0)                                                                                                                                                                                                                                                  
+58|OBJECT|IX|GRANT|                                                                                                                                                                                                                                                                
+58|DATABASE|S|GRANT|                                                                                                                                                                                                                                                                
+88|DATABASE|S|GRANT|                                                                                                                                                                                                                                                                
+98|DATABASE|S|GRANT|                                                                                                                                                                                                                                                                
+
+(10 filas afectadas)

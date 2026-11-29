@@ -1,0 +1,11 @@
+﻿Changed database context to 'master'.
+Changed database context to 'NautaSalud_Interop'.
+
+(4 filas afectadas)
+
+(0 filas afectadas)
+EspecialidadesRemotas
+---------------------
+                    6
+
+(1 filas afectadas)

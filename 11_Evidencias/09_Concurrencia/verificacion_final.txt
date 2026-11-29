@@ -1,0 +1,6 @@
+Changed database context to 'NautaSalud'.
+PacienteID|Telefono
+----------|--------
+1|88880001
+
+(1 filas afectadas)
