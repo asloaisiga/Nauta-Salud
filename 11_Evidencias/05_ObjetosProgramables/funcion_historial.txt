@@ -1,0 +1,21 @@
+﻿Changed database context to 'NautaSalud'.
+PacienteID|NombreCompleto|Edad
+----------|--------------|----
+1|Paciente de prueba 1|22
+2|Paciente de prueba 2|22
+3|Paciente de prueba 3|22
+
+(3 filas afectadas)
+CitaID|Fecha|Hora|Estado|Profesional|ConsultaID|NotasClinicas|DiagnosticoID|CodigoCIE10|Descripcion
+------|-----|----|------|-----------|----------|-------------|-------------|-----------|-----------
+721|2027-03-15|08:00:00|PROGRAMADA|Profesional 1|NULL|NULL|NULL|NULL|NULL
+541|2027-01-13|08:00:00|PROGRAMADA|Profesional 1|NULL|NULL|NULL|NULL|NULL
+361|2026-10-01|08:00:00|REALIZADA|Profesional 1|361|Consulta histórica 361: signos y seguimiento registrados.|361|I10|Hipertensión esencial
+181|2026-09-16|08:00:00|REALIZADA|Profesional 1|181|Consulta histórica 181: signos y seguimiento registrados.|181|I10|Hipertensión esencial
+1|2026-09-01|08:00:00|REALIZADA|Profesional 1|1|Consulta histórica 1: signos y seguimiento registrados.|1|I10|Hipertensión esencial
+1|2026-09-01|08:00:00|REALIZADA|Profesional 1|1|Consulta histórica 1: signos y seguimiento registrados.|501|I10|Hipertensión esencial
+AuditoriaTrasPruebas
+--------------------
+0
+
+(1 filas afectadas)

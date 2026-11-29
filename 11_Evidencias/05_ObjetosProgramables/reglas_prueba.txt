@@ -1,0 +1,30 @@
+﻿Changed database context to 'NautaSalud'.
+NuevaCitaID
+-----------
+725
+Prueba|Transacciones
+------|-------------
+Cita válida, pendiente de ROLLBACK|1
+
+(1 filas afectadas)
+Error|Mensaje
+-----|-------
+2601|Cannot insert duplicate key row in object 'dbo.Cita' with unique index 'UX_Cita_Profesional_Turno'. The duplicate key value is (9, 2027-01-10, 09:00:00).
+
+(1 filas afectadas)
+
+(3 filas afectadas)
+CitaID|EstadoAnterior|EstadoNuevo
+------|--------------|-----------
+507|PROGRAMADA|CONFIRMADA
+506|PROGRAMADA|CONFIRMADA
+505|PROGRAMADA|CONFIRMADA
+
+(3 filas afectadas)
+
+(0 filas afectadas)
+Error|Mensaje
+-----|-------
+51011|Prohibido eliminar consultas históricas.
+
+(1 filas afectadas)
