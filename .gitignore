@@ -1,0 +1,27 @@
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.xel
+*.env
+.env.*
+*.local.sql
+*.local.ps1
+*.local.json
+*.credentials.json
+*.secrets.json
+*.pfx
+*.pem
+*.key
+*.tmp
+*.suo
+*.user
+Thumbs.db
+_tmp/
+.vscode/
+.idea/
+__pycache__/
+_validacion_v1/
+10_Defensa/_build/
+# Captura local de pantalla completa: contiene ventanas ajenas al proyecto.
+11_Evidencias/03_Respaldo_Recuperacion/E03_03_ModificacionControlada.png
