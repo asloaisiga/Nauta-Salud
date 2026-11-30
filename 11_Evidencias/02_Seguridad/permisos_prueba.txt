@@ -1,0 +1,42 @@
+﻿Changed database context to 'NautaSalud'.
+CitaID|Fecha|Hora|Estado|Profesional|Especialidad|Consultorio
+------|-----|----|------|-----------|------------|-----------
+1|2026-09-01|08:00:00|REALIZADA|Profesional 1|Medicina general|C-101
+2|2026-09-01|08:00:00|REALIZADA|Profesional 2|Pediatría|C-102
+3|2026-09-01|08:00:00|REALIZADA|Profesional 3|Cardiología|C-201
+
+(3 filas afectadas)
+Resultado|Detalle
+---------|-------
+Esperado: DENEGADO|The SELECT permission was denied on the object 'Paciente', database 'NautaSalud', schema 'dbo'.
+
+(1 filas afectadas)
+CitaID|Fecha|Hora|Estado|Profesional|Especialidad|Consultorio
+------|-----|----|------|-----------|------------|-----------
+1|2026-09-01|08:00:00|REALIZADA|Profesional 1|Medicina general|C-101
+2|2026-09-01|08:00:00|REALIZADA|Profesional 2|Pediatría|C-102
+3|2026-09-01|08:00:00|REALIZADA|Profesional 3|Cardiología|C-201
+
+(3 filas afectadas)
+Resultado|Detalle
+---------|-------
+Esperado: DENEGADO Paciente|The SELECT permission was denied on the object 'Paciente', database 'NautaSalud', schema 'dbo'.
+
+(1 filas afectadas)
+Resultado|Detalle
+---------|-------
+Esperado: DENEGADO Consulta|The SELECT permission was denied on the object 'Consulta', database 'NautaSalud', schema 'dbo'.
+
+(1 filas afectadas)
+PuedeEliminarPaciente
+---------------------
+0
+
+(1 filas afectadas)
+
+(0 filas afectadas)
+Resultado|Detalle
+---------|-------
+Esperado: DENEGADO DELETE|The SELECT permission was denied on the object 'Paciente', database 'NautaSalud', schema 'dbo'.
+
+(1 filas afectadas)
