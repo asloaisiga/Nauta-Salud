@@ -1,0 +1,30 @@
+Changed database context to 'master'.
+LogicalName                                                                                                                      PhysicalName                                                                                                                                                                                                                                                         Type FileGroupName                                                                                                                    Size                 MaxSize              FileId               CreateLSN                   DropLSN                     UniqueId                             ReadOnlyLSN                 ReadWriteLSN                BackupSizeInBytes    SourceBlockSize FileGroupId LogGroupGUID                         DifferentialBaseLSN         DifferentialBaseGUID                 IsReadOnly IsPresent TDEThumbprint                              SnapshotUrl                                                                                                                                                                                                                                                                                                                                     
+-------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ---- -------------------------------------------------------------------------------------------------------------------------------- -------------------- -------------------- -------------------- --------------------------- --------------------------- ------------------------------------ --------------------------- --------------------------- -------------------- --------------- ----------- ------------------------------------ --------------------------- ------------------------------------ ---------- --------- ------------------------------------------ ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+NautaSalud                                                                                                                       C:\Program Files\Microsoft SQL Server\MSSQL17.MSSQLSERVER\MSSQL\DATA\NautaSalud.mdf                                                                                                                                                                                  D    PRIMARY                                                                                                                                       8388608       35184372080640                    1                           0                           0 DDC190AB-CE9B-437A-A8D3-B6911B00D9E3                           0                           0              6422528             512           1 NULL                                                           0 00000000-0000-0000-0000-000000000000          0         1 NULL                                       NULL                                                                                                                                                                                                                                                                                                                                            
+NautaSalud_log                                                                                                                   C:\Program Files\Microsoft SQL Server\MSSQL17.MSSQLSERVER\MSSQL\DATA\NautaSalud_log.ldf                                                                                                                                                                              L    NULL                                                                                                                                          8388608        2199023255552                    2                           0                           0 D2C4603B-2BD3-4ED0-899E-A5A155114FEF                           0                           0                    0             512           0 NULL                                                           0 00000000-0000-0000-0000-000000000000          0         1 NULL                                       NULL                                                                                                                                                                                                                                                                                                                                            
+
+(2 filas afectadas)
+10 percent processed.
+20 percent processed.
+30 percent processed.
+40 percent processed.
+50 percent processed.
+60 percent processed.
+70 percent processed.
+80 percent processed.
+90 percent processed.
+100 percent processed.
+Processed 800 pages for database 'NautaSalud_Recuperacion', file 'NautaSalud' on file 1.
+Processed 1 pages for database 'NautaSalud_Recuperacion', file 'NautaSalud_log' on file 1.
+RESTORE DATABASE successfully processed 801 pages in 0.029 seconds (215.567 MB/sec).
+Origen   Telefono                 
+-------- -------------------------
+ORIGINAL 00000000                 
+
+(1 filas afectadas)
+Origen     Telefono                 
+---------- -------------------------
+RESTAURADA 88880001                 
+
+(1 filas afectadas)

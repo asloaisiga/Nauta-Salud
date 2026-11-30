@@ -1,0 +1,6 @@
+﻿The backup set on file 1 is valid.
+Resultado
+---------
+Backup previo y CHECKDB de copia sin errores
+
+(1 filas afectadas)
