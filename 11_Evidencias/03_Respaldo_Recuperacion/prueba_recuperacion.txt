@@ -1,0 +1,23 @@
+﻿Changed database context to 'NautaSalud'.
+Momento|PacienteID|Telefono
+-------|----------|--------
+ANTES|1|88880001
+
+(1 filas afectadas)
+
+(1 filas afectadas)
+Momento|PacienteID|Telefono
+-------|----------|--------
+MODIFICADO|1|00000000
+
+(1 filas afectadas)
+Momento|PacienteID|Telefono
+-------|----------|--------
+RECUPERADO|1|88880001
+
+(1 filas afectadas)
+Momento|PacienteID|Telefono
+-------|----------|--------
+REVERTIDO|1|88880001
+
+(1 filas afectadas)

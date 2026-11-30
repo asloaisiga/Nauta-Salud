@@ -1,0 +1,9 @@
+Changed database context to 'NautaSalud'.
+RoleName|ObjectName|permission_name|state_desc
+--------|----------|---------------|----------
+rol_agenda_lectura|vw_AgendaPublica|SELECT|GRANT
+rol_agenda_lectura|vw_IndicadoresGestion|SELECT|GRANT
+rol_agenda_operacion|usp_ProgramarCita|EXECUTE|GRANT
+rol_agenda_operacion|vw_AgendaPublica|SELECT|GRANT
+
+(4 filas afectadas)
