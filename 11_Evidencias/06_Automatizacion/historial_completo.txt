@@ -1,0 +1,20 @@
+﻿Changed database context to 'msdb'.
+step_id|step_name|run_date|run_time|run_status|Mensaje
+-------|---------|--------|--------|----------|-------
+0|(Job outcome)|20261129|20016|1|The job succeeded.  The Job was invoked by Schedule 14 (NS_Prueba_Programada).  The last step to run was step 3 (Notificar resumen de citas).
+3|Notificar resumen de citas|20261129|20017|1|Executed as user: NT SERVICE\SQLSERVERAGENT. NotificaciÃ³n omitida: Database Mail aÃºn no estÃ¡ configurado. [SQLSTATE 01000] (Message 0).  The step succeeded.
+2|Actualizar estadÃ­sticas|20261129|20017|1|Executed as user: NT SERVICE\SQLSERVERAGENT. The step succeeded.
+1|Validar citas|20261129|20017|1|Executed as user: NT SERVICE\SQLSERVERAGENT. The step succeeded.
+0|(Job outcome)|20261129|14918|1|The job succeeded.  The Job was invoked by User Fofo\adolf.  The last step to run was step 3 (Notificar resumen de citas).
+3|Notificar resumen de citas|20261129|14919|1|Executed as user: NT SERVICE\SQLSERVERAGENT. NotificaciÃ³n omitida: Database Mail aÃºn no estÃ¡ configurado. [SQLSTATE 01000] (Message 0).  The step succeeded.
+2|Actualizar estadÃ­sticas|20261129|14919|1|Executed as user: NT SERVICE\SQLSERVERAGENT. The step succeeded.
+1|Validar citas|20261129|14919|1|Executed as user: NT SERVICE\SQLSERVERAGENT. The step succeeded.
+0|(Job outcome)|20261129|14915|0|The job failed.  The Job was invoked by User Fofo\adolf.  The last step to run was step 2 (Actualizar estadÃ­sticas).
+2|Actualizar estadÃ­sticas|20261129|14916|0|Executed as user: NT SERVICE\SQLSERVERAGENT. Fallo didactico controlado del Step 2 [SQLSTATE 42000] (Error 51220).  The step failed.
+1|Validar citas|20261129|14916|1|Executed as user: NT SERVICE\SQLSERVERAGENT. The step succeeded.
+0|(Job outcome)|20261129|14824|1|The job succeeded.  The Job was invoked by User Fofo\adolf.  The last step to run was step 3 (Notificar resumen de citas).
+3|Notificar resumen de citas|20261129|14825|1|Executed as user: NT SERVICE\SQLSERVERAGENT. NotificaciÃ³n omitida: Database Mail aÃºn no estÃ¡ configurado. [SQLSTATE 01000] (Message 0).  The step succeeded.
+2|Actualizar estadÃ­sticas|20261129|14825|1|Executed as user: NT SERVICE\SQLSERVERAGENT. The step succeeded.
+1|Validar citas|20261129|14824|1|Executed as user: NT SERVICE\SQLSERVERAGENT. The step succeeded.
+
+(15 filas afectadas)
