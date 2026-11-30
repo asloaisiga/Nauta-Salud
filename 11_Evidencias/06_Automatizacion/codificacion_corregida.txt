@@ -1,8 +1,0 @@
-﻿Changed database context to 'msdb'.
-step_id     step_name                                                                                                                        PosicionI   PosicionOComando    
------------ -------------------------------------------------------------------------------------------------------------------------------- ----------- --------------------
-          1 Validar citas                                                                                                                              0                    0
-          2 Actualizar estadísticas                                                                                                                   17                    0
-          3 Notificar resumen de citas                                                                                                                 0                  217
-
-(3 filas afectadas)
